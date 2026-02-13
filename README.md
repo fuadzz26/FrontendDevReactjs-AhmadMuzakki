@@ -40,10 +40,9 @@ npm run build
 --------------------------------------------------
 
 
-
---------------------------------------------------
-
 ## Live Project (Netlify)
+
+https://698e7c91a9addecffb90ad83--frontenddevreactjs-ahmadmuzakki.netlify.app/
 --------------------------------------------------
 
 ## Github Repository
